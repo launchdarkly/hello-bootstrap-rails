@@ -126,7 +126,7 @@ GEM
     jbuilder (2.15.1)
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
-    json (3.1.0)
+    json (3.2.0)
     launchdarkly-server-sdk (8.20.1)
       benchmark (~> 0.1, >= 0.1.1)
       concurrent-ruby (~> 1.1)
@@ -320,7 +320,7 @@ DEPENDENCIES
   debug
   importmap-rails
   jbuilder
-  json (~> 3.1)
+  json (~> 3.2)
   launchdarkly-server-sdk (~> 8.20)
   puma (>= 5.0)
   rails (~> 8.1.4)
